@@ -8,13 +8,6 @@ repository = "https://github.com/kite-language/zed-kite"
 
 [grammars.kite]
 repository = "https://github.com/kite-language/tree-sitter-kite"
-# Pin this to the exact commit SHA of the tree-sitter-kite release you
-# want Zed to build against -- see the "Publishing" section of
-# ../../docs/zed-extension-publishing.md for how to get one and why a
-# floating branch name won't work here.
-rev = "82ec559b02b6302044b615ab97999691dc77df48"
-
-[language_servers]
-# No language server yet. This
-# section is left here, empty, as the place a future `kite-lsp` entry
-# would go.
+# Commit of tree-sitter-kite that Zed builds the grammar from. Set it with
+# `scripts/set-grammar-rev.sh` (reads the commit of ../tree-sitter-kite, never writes to git).
+rev = "REPLACE_WITH_TREE_SITTER_KITE_COMMIT_SHA"
